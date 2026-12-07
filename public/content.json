@@ -1,0 +1,562 @@
+{
+  "meta": {
+    "product": "JKUSA Constitutional Academy",
+    "tagline": "Understand Your Constitution. Know Your Power.",
+    "source_status": "Study prototype. The supplied Constitution is labelled Reviewed 2022; its adoption and University Senate approval status have not been independently verified. The supplied 2019 Standing Orders refer to the 2017 Constitution; later amendment/replacement status is unverified.",
+    "pass_mark": 70,
+    "pass_mark_status": "Provisional — requires approval",
+    "source_documents": [
+      {
+        "name": "The J.K.U.S.A Constitution Reviewed 2022",
+        "role": "Primary learning source",
+        "status": "Cover identifies Reviewed 2022; adoption and Senate approval status not verified"
+      },
+      {
+        "name": "JKUSA Standing Orders, Second Edition (2019)",
+        "role": "Supplementary parliamentary procedure",
+        "status": "Text says adopted 2 August 2019 and refers to 2017 Constitution; current compatibility unverified"
+      },
+      {
+        "name": "JKUSA Magazine (2025/2026 edition)",
+        "role": "Historical case studies only",
+        "status": "Not a constitutional or legal authority; verify claims against primary records"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": 1,
+      "day": 1,
+      "title": "The Constitution: identity and authority",
+      "category": "Foundations",
+      "source": "2022 Reviewed Constitution · Preamble; Articles 1 and 8",
+      "duration": "12 min",
+      "summary": "Understand what the supplied Constitution says it is, the Association's name and scope, and the conditions Article 8 states for commencement.",
+      "sections": [
+        [
+          "What the source says",
+          "The document identifies the Association as the Jomo Kenyatta University of Agriculture and Technology Students Association (JKUSA). Article 1 places its head office at JKUAT Main Campus, Juja, and says the Constitution applies across faculties, schools, centres, campuses, colleges and other institutions as determined by the University Senate."
+        ],
+        [
+          "Commencement matters",
+          "Article 8(i) says the Constitution comes into effect once adopted by JKUSA and approved by the University Senate. The supplied PDF alone does not prove when those two steps occurred. The Academy therefore labels the document 'Reviewed 2022 — adoption and Senate approval status not independently verified'."
+        ],
+        [
+          "Campus scenario",
+          "A student at a satellite campus asks whether the Constitution applies there. Article 1(3) expressly includes campuses and other JKUAT institutions as determined by Senate."
+        ],
+        [
+          "Key distinction",
+          "A document's cover date is not, by itself, proof of its legal commencement or proof that no later amendment exists."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "According to Article 8(i), what conditions are stated for this Constitution to come into effect?",
+          "options": [
+            "Publication on the JKUSA website",
+            "Adoption by JKUSA and approval by the University Senate",
+            "Approval by the Speaker alone"
+          ],
+          "a": 1,
+          "why": "Article 8(i) states both adoption by JKUSA and approval by the University Senate."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "day": 2,
+      "title": "Objects and values of JKUSA",
+      "category": "Foundations",
+      "source": "2022 Reviewed Constitution · Article 2",
+      "duration": "10 min",
+      "summary": "Explore the purposes of the Association, including rights protection, welfare, representation and non-partisan operation.",
+      "sections": [
+        [
+          "Core objects",
+          "Article 2 lists objects including protecting individual and collective student rights; promoting academic, artistic and professional development; improving academic standards; supporting diversity and social equity; and advocating for student needs through democratic representation."
+        ],
+        [
+          "Non-partisan principle",
+          "Article 2(xvi) says the aims and objectives are to be practised independently of any political party or religious Association. The Preamble also describes the Association as non-political."
+        ],
+        [
+          "Campus scenario",
+          "A student association activity is designed to favour a political party. The relevant learning point is to compare the activity with the non-partisan language in the Preamble and Article 2(xvi), rather than assuming the activity is permitted."
+        ],
+        [
+          "Think critically",
+          "The objects describe institutional purposes. They should not be treated as a substitute for the detailed powers and procedures in later Articles and Schedules."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "Which Article contains the objects of the Association?",
+          "options": ["Article 1", "Article 2", "Article 7"],
+          "a": 1,
+          "why": "Article 2 is titled Objects of the Association."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "day": 3,
+      "title": "Membership, rights and obligations",
+      "category": "Membership",
+      "source": "2022 Reviewed Constitution · Article 3",
+      "duration": "14 min",
+      "summary": "Learn who may be a member and the rights and duties described for ordinary members.",
+      "sections": [
+        [
+          "Eligibility and membership",
+          "Article 3 says membership is open to all JKUAT students. Its ordinary-membership clause refers to students duly admitted by Senate who pay an annual subscription fee proposed by Congress and approved by the University Senate."
+        ],
+        [
+          "Rights listed",
+          "The rights of ordinary members include voting in Association elections; participating in activities and general meetings; seeking or holding leadership positions subject to the Constitution; expressing opinions in appropriate forums; and reasonable access to relevant Association information, including accounts, audit reports and meeting minutes."
+        ],
+        [
+          "Obligations",
+          "Article 3 requires members to respect the organs of the Association and their decisions, and to abide by the letter and spirit of the Constitution."
+        ],
+        [
+          "Important nuance",
+          "The document contains detailed membership categories and cessation provisions. Read the exact clause before answering an individual eligibility question; do not reduce membership to a single slogan."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "Which of these is expressly listed as a right of an ordinary member?",
+          "options": [
+            "Unrestricted access to every office",
+            "Right to vote in Association elections",
+            "Power to overrule Congress"
+          ],
+          "a": 1,
+          "why": "Article 3(c)(1)(i) lists the right to vote in Association elections."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "day": 4,
+      "title": "The organs of JKUSA",
+      "category": "Governance",
+      "source": "2022 Reviewed Constitution · Article 4",
+      "duration": "15 min",
+      "summary": "Identify the constitutional organs and understand the distinction between executive authority and Congress.",
+      "sections": [
+        [
+          "Four organs",
+          "Article 4 identifies the Student Council, Students’ Congress, Campus Students’ Councils and Executive Committee as organs of JKUSA."
+        ],
+        [
+          "Student Council",
+          "Article 4 states that executive power is vested in the Student Council and that it oversees the day-to-day operations of the Association. Its composition and functions are set out in the Article."
+        ],
+        [
+          "Congress",
+          "The Constitution establishes Students’ Congress as an organ. Its composition, powers and functions should be read from Article 4 and the relevant Schedules; do not assume that Congress and the Student Council are interchangeable."
+        ],
+        [
+          "Campus scenario",
+          "A student asks which body oversees day-to-day Association operations. The text assigns that responsibility to the Student Council. A question about parliamentary proceedings, however, requires the Congress provisions and applicable Standing Orders."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "Which organ does Article 4 say holds the executive power of the Association?",
+          "options": [
+            "Students’ Congress",
+            "Student Council",
+            "Electoral Commission"
+          ],
+          "a": 1,
+          "why": "Article 4 says the executive power is vested in the Student Council."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "day": 5,
+      "title": "Constitutional amendments and review",
+      "category": "Constitution",
+      "source": "2022 Reviewed Constitution · Articles 5 and 6",
+      "duration": "14 min",
+      "summary": "Distinguish the amendment process from the constitution-review process described in the supplied text.",
+      "sections": [
+        [
+          "Article 5 — amendment",
+          "Article 5 sets out a formal amendment route. The supplied text describes a proposal being brought to Congress, support by a two-thirds majority of Members, a further threshold of 65% of total JKUSA members, and submission to the University Senate for approval. Consult the full clause for the exact sequence and wording."
+        ],
+        [
+          "Article 6 — review",
+          "Article 6 says the Constitution shall be reviewed within a period of not less than five years and lists triggers, including changes in University governing documents and motions proposing review. It describes an independent committee of experts and a draft referendum process, followed by submission to Senate for approval."
+        ],
+        [
+          "Do not collapse the two",
+          "Amendment and review are separately addressed in Articles 5 and 6. Their steps and thresholds should not be merged into one generic process."
+        ],
+        [
+          "Source caution",
+          "Appendix 3 separately describes a referendum and says a Constitution Review Commission is formed after a referendum. Article 6 and Appendix 3 should be read together; the Academy flags the relationship for human review rather than inventing a reconciliation."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "Which Articles separately address amendment and review?",
+          "options": [
+            "Articles 1 and 2",
+            "Articles 5 and 6",
+            "Articles 7 and 8"
+          ],
+          "a": 1,
+          "why": "Article 5 is Amendment of the Constitution; Article 6 is Constitution Review."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "day": 6,
+      "title": "Interpretation and implementation",
+      "category": "Constitution",
+      "source": "2022 Reviewed Constitution · Article 7",
+      "duration": "11 min",
+      "summary": "Understand the CIOC role described in Article 7 and why ambiguous provisions should be escalated rather than guessed.",
+      "sections": [
+        [
+          "The CIOC",
+          "Article 7 provides for a Constitution Implementation Oversight Commission (CIOC), made up of members of the Constitution Review Commission after review of the Constitution."
+        ],
+        [
+          "Functions described",
+          "The text gives the CIOC functions relating to interpretation, oversight of implementation, receiving reports from the Speaker, advising on possible inconsistency of policies or actions, and drafting Standing Orders six weeks before elections."
+        ],
+        [
+          "Ambiguity handling",
+          "Article 7(ii)–(iv) describes the CIOC's role where interpretation questions or perceived ambiguities arise. This is a reason for the Academy to distinguish the text from explanation and to flag unresolved issues."
+        ],
+        [
+          "Temporal qualification",
+          "Article 7 also says the CIOC ceases to exist four months after adoption of the Constitution. Do not present it as a currently operating body without evidence of its present status."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "What is one function assigned to the CIOC in Article 7?",
+          "options": [
+            "Conducting all university examinations",
+            "Advising on whether policies or actions contravene the Constitution",
+            "Appointing all campus students"
+          ],
+          "a": 1,
+          "why": "Article 7 lists advisory functions on inconsistency and contravention."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "day": 7,
+      "title": "Elections and representation",
+      "category": "Elections",
+      "source": "2022 Reviewed Constitution · Schedule 1",
+      "duration": "16 min",
+      "summary": "Explore the election framework in Schedule 1, including the Electoral Commission and electoral-college arrangements.",
+      "sections": [
+        [
+          "Electoral Commission",
+          "Schedule 1 assigns the Dean of Students the role of Chief Returning Officer and describes responsibilities for administration and good conduct of JKUSA elections. It also describes sourcing and appointment of election officials."
+        ],
+        [
+          "Election methods",
+          "The Schedule distinguishes Student Council elections through an Electoral College process from popular secret-ballot elections for school representatives, hall representatives and campus councils."
+        ],
+        [
+          "Delegates",
+          "The Schedule describes election of delegates from electoral colleges and says ordinary members who successfully apply as delegates shall not run for an elective seat in the Student Council."
+        ],
+        [
+          "Read the exact schedule",
+          "Election dates, nomination criteria, qualifications and procedures are detailed across Schedule 1. Always cite the relevant subparagraph; this lesson is an orientation, not a substitute for the full schedule."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "According to Schedule 1, how are Student Council elections conducted?",
+          "options": [
+            "Through the Electoral College process",
+            "By appointment of the Speaker",
+            "By open show of hands"
+          ],
+          "a": 0,
+          "why": "Schedule 1(b)(i) says Student Council elections are conducted through the Electoral College process."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "day": 8,
+      "title": "Finance, accountability and special interests",
+      "category": "Accountability",
+      "source": "2022 Reviewed Constitution · Schedule 2; Schedule 3",
+      "duration": "15 min",
+      "summary": "Locate the financial framework and the provisions for special-interest representation.",
+      "sections": [
+        [
+          "Association finance",
+          "Schedule 2 is titled Association Finance. It addresses revenue, expenditure, accounts, signatures, audits and specified funds. Financial questions should be answered from the relevant clause and supporting approved records, not from a magazine story alone."
+        ],
+        [
+          "Special-interest representatives",
+          "Schedule 3 provides for Legal Affairs, Special Needs, International Students and Postgraduate representatives. It says they are appointed by the Student Council and approved by Congress; it further describes appointment responsibilities and competitive processes for specified positions."
+        ],
+        [
+          "Accountability in practice",
+          "A magazine article can be used as a historical case study, but it is not the constitutional rule. For claims about actual allocations or beneficiaries, seek approved budgets, minutes, resolutions and audit records."
+        ],
+        [
+          "Source caution",
+          "The supplied Schedule 2 contains wording that may require clarification. The Academy preserves the source wording and flags it rather than silently correcting it."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "Which Schedule is titled Association Finance?",
+          "options": ["Schedule 1", "Schedule 2", "Schedule 7"],
+          "a": 1,
+          "why": "Schedule 2 is titled Association Finance."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "day": 9,
+      "title": "Leadership duties and integrity",
+      "category": "Leadership",
+      "source": "2022 Reviewed Constitution · Schedule 4; Schedule 7",
+      "duration": "14 min",
+      "summary": "Connect leadership responsibilities with the integrity standards in the Constitution.",
+      "sections": [
+        [
+          "Roles and duties",
+          "Schedule 4 sets out roles and duties for Student Council offices and other leadership positions. Use the relevant office-specific clause when assessing responsibility."
+        ],
+        [
+          "Leadership as public trust",
+          "Schedule 7 says authority assigned to student leadership is a public trust and places responsibility on leaders to serve people rather than rule them."
+        ],
+        [
+          "Guiding principles",
+          "Schedule 7 lists integrity, competence, suitability, impartiality, selfless service, honesty, declaration of conflicting personal interests, accountability and discipline."
+        ],
+        [
+          "Consequences",
+          "The Schedule says a leader who contravenes its principles is subject to the relevant disciplinary procedure and may be removed from office; a person removed for such a contravention is disqualified from other student leadership positions in the University."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "Schedule 7 describes student leadership authority as what?",
+          "options": [
+            "A personal entitlement",
+            "A public trust",
+            "A private business"
+          ],
+          "a": 1,
+          "why": "Schedule 7(1) expressly describes leadership authority as a public trust."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "day": 10,
+      "title": "Meetings, notice and quorum",
+      "category": "Meetings",
+      "source": "2022 Reviewed Constitution · Appendix 1",
+      "duration": "13 min",
+      "summary": "Compare AGM, SGM and extraordinary meetings and learn the stated notice and quorum rules.",
+      "sections": [
+        [
+          "Three classes",
+          "Appendix 1 identifies the Annual General Meeting (AGM), Special General Meeting (SGM) and Extra-ordinary General Meeting."
+        ],
+        [
+          "AGM",
+          "The supplied text says the AGM is held on the last Wednesday of January each year. It specifies written notice, annual reports and accounts, agenda and notice periods."
+        ],
+        [
+          "SGM and extraordinary meeting",
+          "The text says an SGM may be called for a specific purpose by Congress through the Secretary General. An extraordinary meeting may be called for a purpose or emergency by the Chairperson or, in their absence, the Vice Chairperson or another Executive member."
+        ],
+        [
+          "Quorum",
+          "Appendix 1 states that quorum for general meetings, except an Extra-ordinary General Meeting, is 5% of total JKUSA members. The extraordinary meeting quorum is those present, with decisions subject to Congress approval."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "What quorum does Appendix 1 state for general meetings other than an extraordinary meeting?",
+          "options": [
+            "5% of total JKUSA members",
+            "20 Members",
+            "A simple majority of Congress"
+          ],
+          "a": 0,
+          "why": "Appendix 1 states 5% of total JKUSA members."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "day": 11,
+      "title": "Resignation, suspension and referendum",
+      "category": "Accountability",
+      "source": "2022 Reviewed Constitution · Appendices 2 and 3",
+      "duration": "15 min",
+      "summary": "Learn the stated resignation notice, suspension framework and referendum requirements.",
+      "sections": [
+        [
+          "Resignation",
+          "Appendix 2 says an official gives written notice of intent to resign one week before resignation, with specified recipients and publication steps."
+        ],
+        [
+          "Suspension",
+          "Appendix 2 says Congress may suspend an official, form a Disciplinary Committee to investigate, and vote on the report. The text specifies a two-thirds vote and a maximum suspension period of two months."
+        ],
+        [
+          "Referendum",
+          "Appendix 3 describes a referendum proposal supported by 30% of total JKUSA members with representation from all campuses, and passage of the proposal by a two-thirds majority of Congress. It assigns wording and supervision responsibilities to the Chief Returning Officer."
+        ],
+        [
+          "Relationship to review",
+          "Appendix 3 says a Constitution Review Commission shall be formed after a referendum and appointed by the Chairperson. Read this alongside Article 6; the Academy marks their relationship as requiring authoritative clarification."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "What support threshold does Appendix 3 state for a referendum petition?",
+          "options": [
+            "10% of members",
+            "30% of members with representation from all campuses",
+            "A majority of campus chairpersons"
+          ],
+          "a": 1,
+          "why": "Appendix 3(i)(a) and (b) state 30% with representation from all campuses."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "day": 12,
+      "title": "Code of conduct, impeachment and recall",
+      "category": "Accountability",
+      "source": "2022 Reviewed Constitution · Appendices 4 and 5",
+      "duration": "16 min",
+      "summary": "Understand where the Constitution places conduct rules and the broad processes for dissolution, impeachment and recall.",
+      "sections": [
+        [
+          "Code of conduct",
+          "Appendix 4 says the Executive Committee shall draw up a code of conduct according to the Constitution of Kenya and the University Act, for approval and amendment by Congress."
+        ],
+        [
+          "Dissolution",
+          "Appendix 5 describes normal dissolution when the next election date is announced, while office holders continue day-to-day activities in a caretaker capacity."
+        ],
+        [
+          "Impeachment and recall",
+          "Appendix 5 addresses vote of no confidence, right of recall and impeachment. It includes petition requirements, Congress voting thresholds, an investigation committee and a right to be heard. Exact procedures must be read clause by clause."
+        ],
+        [
+          "No shortcut answers",
+          "A political disagreement is not, by itself, proof that the constitutional threshold or procedure for removal has been met. Use the exact Appendix 5 pathway and evidence."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "Which Appendix addresses dissolution, impeachment and right of recall?",
+          "options": ["Appendix 1", "Appendix 3", "Appendix 5"],
+          "a": 2,
+          "why": "Appendix 5 is titled Dissolution, Impeachment and Right of Recall."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "day": 13,
+      "title": "Congress procedure and Standing Orders",
+      "category": "Parliament",
+      "source": "2019 JKUSA Standing Orders · Second Edition; compatibility status unverified",
+      "duration": "17 min",
+      "summary": "Get oriented to parliamentary procedure while recognising that the supplied Standing Orders cite the 2017 Constitution.",
+      "sections": [
+        [
+          "What the document covers",
+          "The 2019 Second Edition covers the first meeting of Parliament, Speaker and Deputy Speaker elections, sittings, quorum, journals and records, order of business, questions, motions, voting, petitions and impeachment procedures."
+        ],
+        [
+          "Important version issue",
+          "The Standing Orders state they were adopted by Congress on 2 August 2019 under Article 4 of the JKUSA Constitution 2017 and say they are to be read with that 2017 Constitution. The supplied main Constitution is a reviewed 2022 document. The available files do not establish whether the Standing Orders were later amended, replaced or formally aligned."
+        ],
+        [
+          "Practical approach",
+          "Treat the Standing Orders as a procedural source supplied for study, not as automatically confirmed current law. Where a provision appears inconsistent with the 2022 Constitution, flag it for confirmation by the authorised JKUSA body or University office."
+        ],
+        [
+          "Parliamentary literacy",
+          "The Standing Orders explain how business is organised and debated. They do not displace the Constitution: the document itself says the Constitution prevails where it requires a fixed majority."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "Which Constitution do the supplied 2019 Standing Orders expressly refer to?",
+          "options": [
+            "The reviewed 2022 Constitution",
+            "The JKUSA Constitution 2017",
+            "The Constitution of Kenya 2010 only"
+          ],
+          "a": 1,
+          "why": "The Standing Orders repeatedly state that they are to be read with the JKUSA Constitution 2017."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "day": 14,
+      "title": "Speaker election: nomination, ballot and threshold",
+      "category": "Parliament",
+      "source": "2019 JKUSA Standing Orders · Part III, Order 2; current compatibility unverified",
+      "duration": "18 min",
+      "summary": "Study the Speaker election steps in the supplied Standing Orders without assuming the document's present legal status.",
+      "sections": [
+        [
+          "Timing and nominations",
+          "The supplied Standing Orders say the Speaker and Deputy Speaker are elected at the first meeting after annual elections, before other business. They specify nomination papers at least two weeks before elections and signatures of 5% of all JKUSA members."
+        ],
+        [
+          "Secret ballot",
+          "The Standing Orders prescribe a secret ballot and describe ballot-paper preparation, ballot-box display and locking, voting arrangements, counting and rejection of unmarked or spoilt ballots."
+        ],
+        [
+          "Threshold and further ballot",
+          "Order 2(xv) says a candidate must receive votes of two-thirds of all Members of JKUSA Parliament. If no candidate reaches that threshold, it describes a further ballot between the candidates receiving the highest and next-highest votes. Read the complete clause and its following subparagraphs before operational use."
+        ],
+        [
+          "Compatibility warning",
+          "The Standing Orders cite the 2017 Constitution and Schedule 1(f) of that Constitution for candidate qualifications. The Academy does not treat those cross-references as confirmed under the supplied 2022 Constitution until the applicable version and amendments are verified."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "What voting method do the 2019 Standing Orders prescribe for Speaker and Deputy Speaker elections?",
+          "options": [
+            "Secret ballot",
+            "Public show of hands",
+            "Online poll only"
+          ],
+          "a": 0,
+          "why": "Part III, Order 2(vii) says the election is by secret ballot."
+        }
+      ]
+    }
+  ]
+}

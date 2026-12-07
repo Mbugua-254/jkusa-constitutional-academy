@@ -1,0 +1,9 @@
+{
+  "name": "JKUSA Constitutional Academy",
+  "short_name": "JKUSA Academy",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f5f8",
+  "theme_color": "#142a45",
+  "description": "Learn the JKUSA Constitution and parliamentary procedure."
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#142a45" />
+    <meta
+      name="description"
+      content="A student-first learning platform for understanding the JKUSA Constitution and parliamentary procedures."
+    />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="stylesheet" href="/styles.css" />
+    <title>JKUSA Constitutional Academy</title>
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <a class="brand" href="#home"
+          ><span class="brand-mark">J</span
+          ><span><b>JKUSA</b><small>CONSTITUTIONAL ACADEMY</small></span></a
+        >
+        <nav id="sideNav">
+          <button class="nav active" data-view="home">
+            ⌂ <span>Home</span></button
+          ><button class="nav" data-view="learn">▤ <span>Learn</span></button
+          ><button class="nav" data-view="tutor">
+            ✳ <span>Constitution Tutor</span></button
+          ><button class="nav" data-view="progress">
+            ◷ <span>My Progress</span></button
+          ><button class="nav" data-view="sources">
+            ▣ <span>Source Library</span>
+          </button>
+        </nav>
+        <div class="sidebar-foot">
+          <span class="status-dot"></span> Learning prototype
+          <small>Local progress on this device</small>
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <button id="menuBtn" class="icon-btn" aria-label="Open menu">
+            ☰
+          </button>
+          <div>
+            <span class="eyebrow">STUDENT LEARNING SPACE</span
+            ><strong id="pageTitle">Your learning dashboard</strong>
+          </div>
+          <div class="top-actions">
+            <span class="pill">14-DAY PATH</span>
+            <div class="avatar">S</div>
+          </div>
+        </header>
+        <div id="app" class="content">
+          <div class="loading">Loading your academy…</div>
+        </div>
+        <footer>
+          JKUSA Constitutional Academy
+          <span
+            >Independent learning prototype · Not an official JKUSA legal
+            interpretation service</span
+          >
+        </footer>
+      </main>
+    </div>
+    <script src="/app.js"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () =>
+          navigator.serviceWorker.register("/sw.js").catch(() => {}),
+        );
+      }
+    </script>
+  </body>
+</html>

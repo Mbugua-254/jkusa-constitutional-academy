@@ -1,0 +1,7 @@
+{
+  "name": "jkusa-constitutional-academy",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  }
+}
