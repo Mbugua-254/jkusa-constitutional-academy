@@ -1,6 +1,11 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "functions": {
+    "api/tutor.py": {
+      "includeFiles": ["public/content.json"]
+    }
+  },
   "rewrites": [
     {
       "source": "/api/tutor",

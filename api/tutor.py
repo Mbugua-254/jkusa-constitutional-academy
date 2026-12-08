@@ -1,4 +1,5 @@
 import json
+import logging
 import os
 import urllib.request
 import urllib.error
@@ -36,8 +37,10 @@ class handler(BaseHTTPRequestHandler):
             answer=''.join(part.get('text','') for item in result.get('output',[]) for part in item.get('content',[]) if part.get('type')=='output_text')
             self.respond(200,{"answer":answer or 'The tutor returned no answer. Please rephrase the question.'})
         except urllib.error.HTTPError as e:
+            logging.exception("OpenAI request failed with HTTP status %s", e.code)
             self.respond(502,{"error":"AI provider error. Check the server-side API configuration."})
         except Exception:
+            logging.exception("Tutor request failed")
             self.respond(500,{"error":"The tutor could not process this request."})
     def do_OPTIONS(self): self.respond(200,{"ok":True})
     def respond(self,status,obj):
